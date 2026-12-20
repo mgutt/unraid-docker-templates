@@ -27,7 +27,6 @@ rsync --dry-run --itemize-changes --archive -e 'ssh -p 5533' root@tower:/mnt/use
   <Category>Backup: Tools:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://upload.wikimedia.org/wikipedia/en/thumb/1/11/Newrsynclogo.png/220px-Newrsynclogo.png</Icon>
   <ExtraParams>--memory=1G</ExtraParams>
   <PostArgs>server</PostArgs>
   <CPUset/>
